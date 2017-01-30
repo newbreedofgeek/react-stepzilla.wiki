@@ -1,5 +1,5 @@
 #### change log
-- 4.0.1
+- 4.1.0
   - fixes Promise catch issue as per [#8](../../../../newbreedofgeek/react-stepzilla/issues/8)
 - 4.0.0
   - step validation via isValidated() now also supports async validation via Promises
