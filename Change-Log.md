@@ -1,4 +1,8 @@
 #### change log
+- 4.3.0
+  - added support for react-validation-mixin driven components, which essentially wraps your step component as a higher order component and provides validation [#9](../../../../newbreedofgeek/react-stepzilla/issues/155)
+- 4.2.0
+  - added support for pure/dump components [#9](../../../../newbreedofgeek/react-stepzilla/issues/9)
 - 4.1.0
   - fixes Promise catch issue as per [#8](../../../../newbreedofgeek/react-stepzilla/issues/8)
 - 4.0.0
