@@ -1,6 +1,9 @@
 #### change log
+- 4.4.4 
+  - **messed up the semver. It should have been 4.4.0 but as I already did a npm publish I'm keeping this as the base 4.4.X version**
+  - added support for updating the next and back button text as per request [#25](../../../../newbreedofgeek/react-stepzilla/issues/25)
 - 4.3.0
-  - added support for react-validation-mixin driven components, which essentially wraps your step component as a higher order component and provides validation [#9](../../../../newbreedofgeek/react-stepzilla/issues/155)
+  - added support for react-validation-mixin driven components, which essentially wraps your step component as a higher order component and provides validation [#15](../../../../newbreedofgeek/react-stepzilla/issues/15)
 - 4.2.0
   - added support for pure/dump components [#9](../../../../newbreedofgeek/react-stepzilla/issues/9)
 - 4.1.0
