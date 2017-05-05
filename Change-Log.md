@@ -1,4 +1,6 @@
 #### change log
+- 4.5.0
+  - upgraded to latest react (v15.5.4) as users on newer versions were complaining about PropType errors. [#37](../../../../newbreedofgeek/react-stepzilla/issues/37)
 - 4.4.4 
   - **messed up the semver. It should have been 4.4.0 but as I already did a npm publish I'm keeping this as the base 4.4.X version**
   - added support for updating the next and back button text as per request [#25](../../../../newbreedofgeek/react-stepzilla/issues/25)
