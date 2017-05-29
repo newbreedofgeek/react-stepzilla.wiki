@@ -1,4 +1,6 @@
 #### change log
+- 4.6.0
+  - fix for "When you only have 2 Steps, nextTextOnFinalActionStep does not work". [#21](../../../../newbreedofgeek/react-stepzilla/issues/21)
 - 4.5.0
   - upgraded to latest react (v15.5.4) as users on newer versions were complaining about PropType errors. [#37](../../../../newbreedofgeek/react-stepzilla/issues/37)
 - 4.4.4 
