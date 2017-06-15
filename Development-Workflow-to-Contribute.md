@@ -14,6 +14,6 @@ Here is the workflow you should follow to contribute any updates/upgrades to Ste
 10. Now run `npm run build`. This this will produce the distribution in "dist"
 11. Now run `npm run build-example` and this will generate a distribution of the new example app that is available [live here](https://newbreedofgeek.github.io/react-stepzilla/)
 12. Check in your code into master or into your own branch and raise a PR
-13. Run `npm publish` to push new version in the registry
+13. Run `npm publish` to push new version in the registry (if you are a contributor who pushed directly to master or ask your PR approved to do this)
 14. Give it a few minutes and visit [the new live example app here](https://newbreedofgeek.github.io/react-stepzilla/). Make sure the new version you added in step 9 is shown on the top right corner and also do a complete smoke test to verify your changes
 15. Update the (WIKI change log here)[https://github.com/newbreedofgeek/react-stepzilla/wiki/Change-Log] with a new entry and explain what changed.
