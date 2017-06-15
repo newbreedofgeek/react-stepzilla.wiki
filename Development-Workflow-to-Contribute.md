@@ -1,4 +1,4 @@
-Hi Contributers,
+Hi Contributors,
 
 Here is the workflow you should follow to contribute any updates/upgrades to StepZilla.
 
