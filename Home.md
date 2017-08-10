@@ -1,4 +1,4 @@
-# Welcome to the react-stepzilla wiki
+## Welcome to the react-stepzilla wiki
 
 All instructions are in the README but here are a few more links.
 
