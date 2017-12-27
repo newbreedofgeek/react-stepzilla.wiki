@@ -1,4 +1,7 @@
+- UPDATE 28/12/2017: For now `Major` and `Minor` Release notes can be found in the [releases](https://github.com/newbreedofgeek/react-stepzilla/releases) area. Only `Patch` notes will be added below
+
 #### change log
+
 - 4.6.0
   - fix for "When you only have 2 Steps, nextTextOnFinalActionStep does not work". [#21](../../../../newbreedofgeek/react-stepzilla/issues/21)
 - 4.5.0
