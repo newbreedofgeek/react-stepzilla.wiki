@@ -1,4 +1,4 @@
-- UPDATE 28/12/2017: For now `Major` and `Minor` Release notes can be found in the [releases](https://github.com/newbreedofgeek/react-stepzilla/releases) area. Only `Patch` notes will be added below
+**UPDATE 28/12/2017: For now `Major` and `Minor` Release notes can be found in the [releases](https://github.com/newbreedofgeek/react-stepzilla/releases) area. Only `Patch` notes will be added below**
 
 #### change log
 
